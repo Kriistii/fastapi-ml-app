@@ -35,7 +35,7 @@ def read_root():
 
 @app.get("/predict")
 def predict():
-    print("task 1 - commit 2")
+    print("tt1")
     random_data = np.random.randn(5)
     prediction = np.mean(random_data)
     return {"prediction": prediction, "data": random_data.tolist()}
